@@ -1,0 +1,32 @@
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Alembic
+migrations/versions/__pycache__/
+
+# macOS
+.DS_Store
+
+# Project instructions (not for repo)
+CLAUDE.md
+PROMPT.md
+
+# IDE
+.idea/
+.vscode/
